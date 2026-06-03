@@ -1,0 +1,49 @@
+
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+env/
+.venv/
+ENV/
+
+# IDEs
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# PyInstaller
+build/
+dist/
+*.spec
+
+# Logs
+*.log
+
+# Qt / PySide6 cache
+*.qmlc
+*.jsc
+
+# Temporary files
+*.tmp
+*.bak
+
+# Project-specific ignores
+*.pyc
+*.pyo
+*.pyd
+
+# Coverage reports
+htmlcov/
+.coverage
+coverage.xml
+
+#Personales
+/exportar_codigo.py
+/codigo_fuente.txt
+/otros/
